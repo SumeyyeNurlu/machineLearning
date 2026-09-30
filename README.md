@@ -33,7 +33,7 @@ Modelin karar mekanizmasında en belirleyici 3 öznitelik şunlar olmuştur:
 * Sınıf ağırlıklandırması (`class_weight='balanced'`) uygulanması, kaçırılan müşteri oranını dramatik şekilde azaltmıştır.
 * **Gradient Boosting**, terk eden müşterilerin **%91.69'unu** başarıyla tespit ederek en yüksek ayrıştırma gücüne (`ROC-AUC = 0.9927`) ulaşmış ve nihai model olarak seçilmiştir.
 
-
+![Confusion Matrices](confusion_matrices.png)
 
 ---
 
